@@ -1,0 +1,17 @@
+{
+  "services": {
+    "Google": "google.com",
+    "Cloudflare": "1.1.1.1",
+    "ChatGPT": "chatgpt.com",
+    "GitHub": "github.com",
+    "Wikipedia": "wikipedia.org",
+    "Bing": "bing.com",
+    "YouTube": "youtube.com",
+    "Aparat": "aparat.com",
+    "Digikala": "digikala.com",
+    "Divar": "divar.ir",
+    "Snapp": "snapp.ir"
+  },
+  "interval": 60,
+  "notifications": true
+}
